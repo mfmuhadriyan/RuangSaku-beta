@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#173f34" />
+    <title>RuangSaku · Keuangan pribadi</title>
+    <meta
+      name="description"
+      content="Catat pemasukan dan pengeluaran serta atur pembagian anggaran bulanan Anda."
+    />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./app.js" type="module"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Langsung ke konten</a>
+    <aside id="sidebar" aria-label="Menu samping">
+      <a class="brand" href="#ringkasan" aria-label="RuangSaku, buka ringkasan"
+        ><img src="./icon.svg" alt="" width="39" height="39" /><span
+          >Ruang<span class="brand-light">Saku</span></span
+        ></a
+      >
+      <nav id="nav" aria-label="Navigasi utama"></nav>
+      <div class="sidebar-foot">
+        <button class="data-nav" data-action="custom-menu">
+          <span data-icon="sliders"></span>Atur menu
+        </button>
+        <button class="data-nav" data-action="data">
+          <span data-icon="database"></span>Kelola data
+        </button>
+        <div class="profile">
+          <span class="profile-icon" data-icon="user"></span
+          ><span
+            ><strong>Dompet pribadi</strong
+            ><small><i></i>Penyimpanan lokal</small></span
+          >
+        </div>
+      </div>
+    </aside>
+    <div id="shade" hidden></div>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="crumbs">
+          <button
+            class="icon-button menu-toggle"
+            data-action="menu"
+            aria-label="Buka menu"
+          >
+            <span data-icon="menu"></span></button
+          ><span class="desktop-icon" data-icon="home"></span
+          ><span class="crumb-parent">Ruang pribadi</span
+          ><span class="crumb-sep">/</span><strong id="crumb">Ringkasan</strong>
+        </div>
+        <div class="top-right">
+          <button id="example" data-action="data" class="example-tag"></button
+          ><span class="top-divider"></span
+          ><span class="avatar" aria-label="Ruang Saku">RS</span>
+        </div>
+      </header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+    <dialog id="dialog"><div id="dialog-body"></div></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
